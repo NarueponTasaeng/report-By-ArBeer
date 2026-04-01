@@ -125,13 +125,13 @@ function generate() {
   const text = 
 `📅 วันที่: ${d}
 👤 ผู้ส่ง: ${name}
-━━━━━━━━━━━━━━━━━━━━
+-----------------------------
 ${pad("ส่งมอบ 📲", send)}
 ${pad("ส่งสำเร็จ ✅", success)}
 ${pad("ปฏิเสธ ❌", reject)}
 ${pad("ติดต่อไม่ได้ 🔕", fail)}
 ${pad("เลื่อน ⏭️", delay)}
-━━━━━━━━━━━━━━━━━━━━
+-----------------------------
 ❗ หมายเหตุ: ${note}`;
 
   document.getElementById("output").innerText = text;
